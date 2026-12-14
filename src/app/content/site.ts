@@ -1,0 +1,306 @@
+export const site = {
+  brand: "CorrLink",
+  tagline: "Messaging, release countdown, and reentry checklists for iPhone.",
+  email: "tadej@rogelj.buzz",
+  year: "2026",
+  app: {
+    id: "6846507057",
+    url: "https://apps.apple.com/app/id6846507057",
+    category: "Messaging & Countdown for iPhone",
+  },
+  nav: [
+    { label: "Home", to: "/" },
+    { label: "App", to: "/app" },
+    { label: "About", to: "/about" },
+    { label: "Support", to: "/support" },
+    { label: "Contact", to: "/contact" },
+  ],
+  hero: {
+    headline: "Stay close, count the days home",
+    subtitle:
+      "Send messages, follow facility review status, and track your release countdown and checklists in one iPhone app.",
+    primaryCta: "Download",
+    secondaryCta: "Explore the app",
+    screens: [
+      {
+        src: "/images/screen-messages.webp",
+        alt: "CorrLink Messages screen with pinned countdown and conversations",
+      },
+      {
+        src: "/images/screen-countdown.webp",
+        alt: "CorrLink Countdown screen showing days until release and the way home plan",
+      },
+      {
+        src: "/images/screen-chat.webp",
+        alt: "CorrLink Chat screen showing delivered and in-review messages",
+      },
+    ],
+  },
+  statement: {
+    text: "Keep everyday conversations going, prepare for release day step by step, and send completed plan updates into chat whenever you are ready.",
+  },
+  featureSplit: [
+    {
+      id: "inbox",
+      label: "Messages",
+      title: "Every conversation and review status in one place",
+      body: "Search past messages, see unread threads, and check whether a note is in review by the facility or waiting on approval.",
+      bullets: [
+        "Pinned countdown summary at the top of Messages",
+        "Status line for in-review messages and pending approvals",
+        "Fast search across contacts and conversations",
+      ],
+      screen: "/images/screen-messages.webp",
+      alt: "CorrLink Messages inbox screen",
+    },
+    {
+      id: "chat",
+      label: "Chat & Plan Updates",
+      title: "Send notes and share finished steps in chat",
+      body: "Keep everyday messages and reentry progress in the same thread, with clear Delivered, Read, and In review labels underneath.",
+      bullets: [
+        "Compact countdown bar pinned under the contact header",
+        "Inline Plan Update cards sent from your checklists",
+        "Photo sharing where the facility permits it",
+      ],
+      screen: "/images/screen-plan-update.webp",
+      alt: "CorrLink Chat thread with a Plan Update card for Housing",
+    },
+    {
+      id: "countdown",
+      label: "Countdown",
+      title: "Track the estimated release date week by week",
+      body: "Keep your release countdown and week progress in view, and switch between people when tracking more than one contact.",
+      bullets: [
+        "Day counter and week-by-week timeline",
+        "Edit the estimated release date whenever plans change",
+        "Default parts for Documents, Housing, Work, and First Day",
+      ],
+      screen: "/images/screen-countdown.webp",
+      alt: "CorrLink Countdown screen with days remaining and way home parts",
+    },
+    {
+      id: "contacts",
+      label: "Contacts",
+      title: "Facility lookup and approval tracking",
+      body: "Add a contact by selecting their facility and entering their ID, then track Approved, Waiting for approval, Transferring, Not approved, or Blocked status.",
+      bullets: [
+        "Grouped lists for Approved, Waiting, and Not active contacts",
+        "Facility name and ID shown under each person",
+        "Status updates when someone transfers or approval changes",
+      ],
+      screen: "/images/screen-contacts.webp",
+      alt: "CorrLink Contacts screen grouped by approval status",
+    },
+  ],
+  spotlight: {
+    title: "Built around the details that matter before release day",
+    body: "Organize Documents, Housing, Work, and First Day into concrete steps, mark items done on your own timeline, and choose which updates to send into chat.",
+    linkLabel: "Explore all screens",
+    linkTo: "/app",
+    screen: "/images/screen-housing.webp",
+    alt: "CorrLink Housing checklist showing steps and the Share Update button",
+    cards: [
+      {
+        tag: "Documents",
+        title: "Keep IDs and paperwork on schedule",
+        body: "Track due dates for state IDs and required forms alongside who owns each step.",
+        image: "/images/pill-docs.webp",
+        alt: "Two leather ID badge holders, a magnifying glass, paperclips, and pens on a dark surface",
+      },
+      {
+        tag: "Housing",
+        title: "Track lease and home plan steps",
+        body: "Mark housing tasks done and send a structured update card into chat when ready.",
+        image: "/images/pill-keys.webp",
+        alt: "House keys held in hand",
+      },
+      {
+        tag: "Work",
+        title: "Prepare resumes and schedules early",
+        body: "Add work milestones, classes, or library jobs directly to your way-home plan.",
+        image: "/images/pill-work.webp",
+        alt: "Work helmet, gloves, and boots on wood",
+      },
+      {
+        tag: "First Day",
+        title: "Plan the welcome home",
+        body: "Keep pickup details and first-day reminders ready as the countdown gets closer.",
+        image: "/images/pill-home.webp",
+        alt: "Warm wooden porch chair at home",
+      },
+    ],
+  },
+  appScreens: [
+    {
+      id: "messages",
+      tab: "Messages",
+      title: "Conversations and pinned countdown",
+      body: "Open Messages to see your pinned countdown above every thread, along with unread markers and facility review status.",
+      points: [
+        "Search conversations by name or text",
+        "See when a message is in review by the facility",
+        "Track contacts waiting for facility approval",
+      ],
+      screen: "/images/screen-messages.webp",
+      alt: "CorrLink Messages screen",
+    },
+    {
+      id: "chat",
+      tab: "Chat",
+      title: "Readable threads with delivery status",
+      body: "Each chat keeps the contact’s facility and ID in the header, pins the countdown below it, and marks Delivered, Read, and In review clearly.",
+      points: [
+        "Compact release countdown pinned under the header",
+        "Timestamps and clear delivery indicators",
+        "Photo picker where the facility permits photos",
+      ],
+      screen: "/images/screen-chat.webp",
+      alt: "CorrLink Chat screen",
+    },
+    {
+      id: "plan-update",
+      tab: "Plan Updates",
+      title: "Send completed steps into chat",
+      body: "When you finish a reentry task, like signing a lease or gathering an ID, send a structured Plan Update card directly inside your thread.",
+      points: [
+        "Shows part name, completed step, and overall count",
+        "Follows the same facility review status as messages",
+        "Sent only when you tap to share an update",
+      ],
+      screen: "/images/screen-plan-update.webp",
+      alt: "CorrLink Chat thread with Housing Plan Update card",
+    },
+    {
+      id: "countdown",
+      tab: "Countdown",
+      title: "Days left and the way home",
+      body: "Follow the estimated release date on a week-by-week timeline and organize preparation into Documents, Housing, Work, First Day, or custom parts.",
+      points: [
+        "Edit the estimated release date anytime",
+        "Visual week-by-week progress bar",
+        "Add custom parts like health, money, or school",
+      ],
+      screen: "/images/screen-countdown.webp",
+      alt: "CorrLink Countdown screen",
+    },
+    {
+      id: "housing",
+      tab: "Checklists",
+      title: "Concrete steps with owners and due dates",
+      body: "Inside each part, note whether a step is for you or your loved one, set due dates, check off finished tasks, and choose what to share.",
+      points: [
+        "Separate active steps from Done items",
+        "Shows whether a completed step is Not shared yet, In review, or Delivered",
+        "One button to share selected updates into chat",
+      ],
+      screen: "/images/screen-housing.webp",
+      alt: "CorrLink Housing checklist screen",
+    },
+    {
+      id: "contacts",
+      tab: "Contacts",
+      title: "Every facility contact organized by status",
+      body: "Look up a facility, enter a person’s details and ID, and keep Approved, Waiting for approval, Transferring, Not approved, and Blocked contacts clearly separated.",
+      points: [
+        "Facility name and ID displayed on every row",
+        "Clear pending dates for sent approval requests",
+        "Quick search across your contact list",
+      ],
+      screen: "/images/screen-contacts.webp",
+      alt: "CorrLink Contacts screen",
+    },
+  ],
+  appSettings: [
+    {
+      title: "Notifications",
+      body: "Configure alert preferences in Settings so you decide how updates appear on your iPhone.",
+    },
+    {
+      title: "Language",
+      body: "Switch app language preferences directly inside the Settings tab.",
+    },
+    {
+      title: "Help & Legal",
+      body: "Browse built-in Help & FAQ topics, reach Contact Support, or read Privacy & Terms anytime.",
+    },
+  ],
+  faq: [
+    {
+      group: "Messaging",
+      q: "How does message review work?",
+      a: "Messages sent through correctional messaging systems may be reviewed by the facility before delivery. CorrLink shows when a message is still in review by the facility, when it has been delivered, and when it has been read.",
+    },
+    {
+      group: "Messaging",
+      q: "Why might a message be rejected?",
+      a: "Each facility applies its own content and attachment rules. If a message does not meet facility guidelines, it can be rejected during review and marked in the conversation thread.",
+    },
+    {
+      group: "Messaging",
+      q: "Can I send photos?",
+      a: "CorrLink includes a photo picker in chat where the facility permits photo messaging. If a facility does not allow photos, the chat indicates that photos are not available for that contact.",
+    },
+    {
+      group: "Contacts & Countdown",
+      q: "How do I add a contact?",
+      a: "Open the Contacts tab, choose the person’s facility, enter their details and ID, and review the request before sending. Their entry stays under Waiting for approval until approved.",
+    },
+    {
+      group: "Contacts & Countdown",
+      q: "Who sees the countdown and plan updates?",
+      a: "Your countdown and checklists live in CorrLink for your own planning. Individual completed steps are only sent into the conversation when you choose to share an update.",
+    },
+  ],
+  download: {
+    title: "Stay close every day",
+    subtitle:
+      "Messages, facility review visibility, and your release countdown home, built for iPhone.",
+    cta: "Download on the App Store",
+    qrCaption: "Scan to download",
+    screen: "/images/screen-countdown.webp",
+    alt: "CorrLink Countdown screen on iPhone",
+  },
+  about: {
+    title: "Built to make distance easier to navigate",
+    lead: "Staying in touch across facility rules takes patience. Preparing for release day takes steady organization. CorrLink brings both into one clear iPhone app.",
+    calloutTitle: "Designed around real facility workflows",
+    calloutBody:
+      "Every status label in CorrLink reflects what actually happens in correctional messaging: pending approval, in review by the facility, delivered, read, or rejected.",
+    calloutScreen: "/images/screen-plan-update.webp",
+    calloutAlt: "CorrLink Chat thread with a completed Housing plan update card",
+    storyTitle: "Why CorrLink exists",
+    paragraphs: [
+      "Many families juggle separate notes, calendar reminders, and message threads just to keep track of which contact was approved, which note is still in review, and what needs to happen before release day.",
+      "CorrLink pairs everyday messaging with a personal release countdown and structured checklists for Documents, Housing, Work, and First Day so important dates and finished steps never get buried.",
+      "Every screen is built to stay calm and readable: plain status labels instead of guesswork, clear contact approval states, and full control over which checklist updates you send into chat.",
+    ],
+  },
+  contact: {
+    title: "Contact",
+    lead: "Questions about CorrLink, feedback on the app, or help with a screen? Write to our support email directly.",
+    topics: [
+      "General question",
+      "Messaging & review status",
+      "Contacts & approval",
+      "Countdown & checklists",
+      "Feedback",
+    ],
+  },
+  footer: {
+    product: [
+      { label: "Home", to: "/" },
+      { label: "App", to: "/app" },
+      { label: "Download", href: "https://apps.apple.com/app/id6846507057" },
+    ],
+    company: [
+      { label: "About", to: "/about" },
+      { label: "Contact", to: "/contact" },
+    ],
+    help: [
+      { label: "Support & FAQ", to: "/support" },
+      { label: "Privacy Policy", to: "/privacy" },
+      { label: "Terms of Use", to: "/terms" },
+    ],
+  },
+};
