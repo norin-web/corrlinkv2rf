@@ -4,9 +4,9 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  // Hosted on GitHub Pages subpath (/corrlinkv2rf/).
-  // When a custom domain is attached (public/CNAME), switch base to "/" in the same commit.
-  base: "/corrlinkv2rf/",
+  // Custom domain mailbridgeapp.live (public/CNAME) -> served from root.
+  // If the domain is ever removed, switch back to "/corrlinkv2rf/" or every asset 404s.
+  base: "/",
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
 });
